@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        h2{
+            color:red
+        }
+    </head>
+    
+    <body>
+        <h2>cola</h2>
+        <h2>pepsi</h2>
+        <h2>sprite</h2>
+    </body>
+</html>
